@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ozeroute - Premium Airport Transfer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="top-nav">
+        <div class="logo">
+            <img src="https://www.ozeroute.com//assets/images/logo.svg?w=128&q=75&f=auto" alt="Ozeroute Logo" class="brand-logo">
+        </div>
+        <div class="language-selector">
+            <span class="flag">🇬🇧</span>
+            <svg class="chevron" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </div>
+    </header>
+
+    <!-- Confirmation Block (Above Fold) -->
+    <section class="confirmation-block">
+        <div class="route-card">
+            <div class="route-details">
+                <div class="timeline">
+                    <div class="dot start-dot"></div>
+                    <div class="line"></div>
+                    <div class="dot end-dot"></div>
+                </div>
+                <div class="locations">
+                    <div class="location-item">
+                        <span class="location-name">Aéroport de Beauvais Terminal 1</span>
+                    </div>
+                    <div class="location-item">
+                        <span class="location-name highlight">Serris Danube (DISNEYLAND)</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="ride-info">
+                <div class="vehicle-tag">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 12 10s-6.7.6-8.5 1.1C2.7 11.3 2 12.1 2 13v3c0 .6.4 1 1 1h2"/><rect width="16" height="10" x="4" y="4" rx="2"/><circle cx="6.5" cy="16.5" r="2.5"/><circle cx="17.5" cy="16.5" r="2.5"/></svg>
+                    <span>Premium Shuttle</span>
+                </div>
+                <div class="price-tag">
+                    <span class="price-label">Fixed Price</span>
+                    <span class="price-amount">35.40 €</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Action Block (Form) -->
+    <section class="action-block">
+        <form class="booking-form" id="bookingForm">
+            <div class="form-row split-row">
+                <div class="form-group">
+                    <label for="date">Departure Date</label>
+                    <div class="input-wrapper">
+                        <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="time">Time <button type="button" class="btn-now" id="btnNow">Now</button></label>
+                    <div class="input-wrapper">
+                        <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        <input type="time" id="time" name="time" required>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="passengers">Passengers</label>
+                <div class="input-wrapper select-wrapper">
+                    <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    <select id="passengers" name="passengers">
+                        <option value="1">1 Passenger</option>
+                        <option value="2">2 Passengers</option>
+                        <option value="3">3 Passengers</option>
+                        <option value="4">4 Passengers</option>
+                        <option value="5">5 Passengers</option>
+                        <option value="6">6 Passengers</option>
+                        <option value="7">7 Passengers</option>
+                        <option value="8">8 Passengers</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="submit" class="cta-button">
+                Check availability
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+
+            <div class="trust-badge">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                Secure payment • Instant confirmation
+            </div>
+            
+            <div class="payment-methods">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Apple_Pay_logo.svg" alt="Apple Pay" class="pay-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/f2/Google_Pay_Logo.svg" alt="Google Pay" class="pay-logo google-pay-logo">
+            </div>
+        </form>
+    </section>
+
+    <footer class="site-footer">
+        Ozeroute FRB104
+    </footer>
+
+    <!-- Success Modal Overlay (Hidden by default) -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+            </div>
+            <h3>Booking Processing!</h3>
+            <p>Redirecting to secure payment...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
